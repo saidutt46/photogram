@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+*.xcodeproj
+DerivedData/
+.DS_Store
+
+# Local test artifacts
+*.usdz
+*.obj
+*.mtl
+/scratch/
